@@ -1,0 +1,3 @@
+<!doctype html><html><head><meta charset=utf-8><title>小岛主页</title></head><body><script>
+(async()=>{let s='';for(let i=0;i<17;i++){s+=await (await fetch('part'+i+'.txt')).text();}document.open();document.write(s);document.close();})();
+</script></body></html>
